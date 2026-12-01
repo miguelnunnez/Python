@@ -1,0 +1,182 @@
+[
+{
+    "tipo": "titulo",
+    "contenido": "Menú",
+    "url": "https://www.halowaypoint.com/es-mx"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Noticias",
+    "url": "https://www.halowaypoint.com/es-mx"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Síguenos",
+    "url": "https://www.halowaypoint.com/es-mx"
+},
+{
+    "tipo": "enlace",
+    "texto": "Ir al contenido principal",
+    "destino": "https://www.halowaypoint.com/es-mx#skip"
+},
+{
+    "tipo": "enlace",
+    "texto": ".st0{fill:#EBEBEB;}\n\t.st1{fill:url(#SVGID_1_);}\n\t.st2{fill:#C8C8C8;}",
+    "destino": "https://www.halowaypoint.com/es-mx"
+},
+{
+    "tipo": "enlace",
+    "texto": "Halo Infinite",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-infinite"
+},
+{
+    "tipo": "enlace",
+    "texto": "Halo: The Master Chief Collection",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-the-master-chief-collection"
+},
+{
+    "tipo": "enlace",
+    "texto": "Halo: Campaña Evolucionada",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-campaign-evolved"
+},
+{
+    "tipo": "enlace",
+    "texto": "Novedades",
+    "destino": "https://www.halowaypoint.com/es-mx/news"
+},
+{
+    "tipo": "enlace",
+    "texto": "Acerca de",
+    "destino": "https://www.halowaypoint.com/es-mx/halofest"
+},
+{
+    "tipo": "enlace",
+    "texto": "Concursos",
+    "destino": "https://www.halowaypoint.com/es-mx/esports/halofest-contests"
+},
+{
+    "tipo": "enlace",
+    "texto": "Competencia",
+    "destino": "https://www.halowaypoint.com/es-mx/news/halo-fest-competition"
+},
+{
+    "tipo": "enlace",
+    "texto": "Preguntas frecuentes",
+    "destino": "https://www.halowaypoint.com/es-mx/esports/halo-fest-faq"
+},
+{
+    "tipo": "enlace",
+    "texto": "25º Aniversario",
+    "destino": "https://www.halowaypoint.com/es-mx/halo25together"
+},
+{
+    "tipo": "enlace",
+    "texto": "Halo Insider",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-insider"
+},
+{
+    "tipo": "enlace",
+    "texto": "Navegador de contenidos",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-infinite/ugc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Clasificaciones",
+    "destino": "https://www.halowaypoint.com/es-mx/halo-infinite/leaderboards"
+},
+{
+    "tipo": "enlace",
+    "texto": "Halo Campeonato Mundial",
+    "destino": "https://www.halowaypoint.com/es-mx/esports/halowc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Esports",
+    "destino": "https://www.halowaypoint.com/es-mx/esports"
+},
+{
+    "tipo": "enlace",
+    "texto": "Clasificaciones de HCS",
+    "destino": "https://www.halowaypoint.com/es-mx/esports/hcs-leaderboards"
+},
+{
+    "tipo": "enlace",
+    "texto": "Clasificaciones HCS FFA",
+    "destino": "https://www.halowaypoint.com/es-mx/esports/hcs-ffa-leaderboards"
+},
+{
+    "tipo": "enlace",
+    "texto": "Soporte",
+    "destino": "https://support.halowaypoint.com"
+},
+{
+    "tipo": "enlace",
+    "texto": "Equipo",
+    "destino": "https://shop.xboxgamestudios.com/collections/halo-gear?utm_source=halowaypoint&utm_medium=referral&utm_campaign=evergreen&utm_content=header-nav"
+},
+{
+    "tipo": "enlace",
+    "texto": "Iniciar sesión",
+    "destino": "https://www.halowaypoint.com/sign-in?path=%2Fes-mx%2F"
+},
+{
+    "tipo": "enlace",
+    "texto": "COMPRA AHORA",
+    "destino": "https://www.halowaypoint.com/halo-campaign-evolved/buy"
+},
+{
+    "tipo": "enlace",
+    "texto": "VER TRÁILER",
+    "destino": "https://youtu.be/5KhzCSeZxAU"
+},
+{
+    "tipo": "enlace",
+    "texto": "MÁS INFORMACIÓN",
+    "destino": "https://www.halowaypoint.com/news/early-access-begins"
+},
+{
+    "tipo": "enlace",
+    "texto": "Ir a todas las noticias",
+    "destino": "https://www.halowaypoint.com/es-mx/news"
+},
+{
+    "tipo": "enlace",
+    "texto": ".cls-1<!-- -->{<!-- -->fill:#fff<!-- -->}",
+    "destino": "https://discord.gg/halo"
+},
+{
+    "tipo": "enlace",
+    "texto": "Carreras",
+    "destino": "https://aka.ms/HaloJobs"
+},
+{
+    "tipo": "enlace",
+    "texto": "California Consumer Privacy Act (CCPA) Opt-Out Icon",
+    "destino": "https://aka.ms/yourcaliforniaprivacychoices"
+},
+{
+    "tipo": "enlace",
+    "texto": "Tus opciones de privacidad",
+    "destino": "https://go.microsoft.com/fwlink/?linkid=2259814"
+},
+{
+    "tipo": "enlace",
+    "texto": "Privacidad y cookies",
+    "destino": "https://go.microsoft.com/fwlink/?LinkId=521839"
+},
+{
+    "tipo": "enlace",
+    "texto": "Marcas",
+    "destino": "http://www.microsoft.com/trademarks"
+},
+{
+    "tipo": "enlace",
+    "texto": "Condiciones de uso",
+    "destino": "https://www.microsoft.com/servicesagreement"
+},
+{
+    "tipo": "enlace",
+    "texto": "Microsoft 2026",
+    "destino": "https://www.microsoft.com/"
+}
+]
